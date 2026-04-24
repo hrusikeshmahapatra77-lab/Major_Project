@@ -1,0 +1,36 @@
+# ── Python ──
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Large binary files (exceed GitHub 100MB limit) ──
+*.pkl
+accuracy_plot.png
+
+# ── Node.js ──
+node_modules/
+.next/
+
+# ── IDE / OS ──
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Build artifacts ──
+*.zip
+tsconfig.tsbuildinfo
+
+# ── Misc ──
+.github
+.clinerules/
+.kilocode/
+.roo/
+.windsurf/
+.cursor/
+.kiro/
+.qoder/
+.augment/
